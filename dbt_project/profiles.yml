@@ -1,0 +1,10 @@
+# Project-local profile so the repo runs from a fresh clone.
+# Use with: dbt <command> --profiles-dir .   (or `make debug` from the repo root)
+ai_productivity:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Relative to dbt_project/, where dbt is run
+      path: ../data/ai_productivity.duckdb
+      threads: 4

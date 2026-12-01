@@ -1,0 +1,22 @@
+# Generated data (reproducible from generator/generate.py with a fixed seed)
+data/raw/*
+!data/raw/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
+.DS_Store
+dbt_project/.user.yml
